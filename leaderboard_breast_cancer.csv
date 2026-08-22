@@ -1,0 +1,7 @@
+model,best_score,best_params,train_time_sec
+SVM,0.9808380020516058,"{'model__kernel': 'linear', 'model__C': 0.1}",0.9
+LogisticRegression,0.9805295944748366,{'model__C': 1},5.01
+RandomForest,0.9737278310076448,"{'model__n_estimators': 100, 'model__max_depth': 10}",17.23
+KNN,0.9723507207260068,{'model__n_neighbors': 9},0.41
+GradientBoosting,0.968629368332088,"{'model__n_estimators': 200, 'model__learning_rate': 0.1}",18.15
+DecisionTree,0.9463925326547985,"{'model__min_samples_split': 2, 'model__max_depth': None}",1.32
